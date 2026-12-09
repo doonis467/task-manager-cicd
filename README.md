@@ -1,3 +1,3 @@
-## CI verification
+пупупу
 
-GitHub Actions pull request trigger verification.
+добавили в конец
